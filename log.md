@@ -618,3 +618,9 @@
 
 ## [2026-06-09 20:58] system | 自动 ingester
 - 新建 1 页，更新 0 页，跳过 0 个文件
+
+## [2026-06-09 21:06] ingest | 会话纪要 2026 06 09 MemoryCachingRNN论文
+- 新建comparison页 → comparisons/会话纪要_2026-06-09-MemoryCachingRNN论文.md（research）
+
+## [2026-06-09 21:06] system | 自动 ingester
+- 新建 1 页，更新 0 页，跳过 0 个文件

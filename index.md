@@ -124,3 +124,5 @@ title: Wiki Index
 | [[entities/会话纪要_2026-06-09-wiki全自动改造.md]] | entity | 完成 Karpathy LLM Wiki 从静态仓库到自动运维系统的完整改造。包括 SCHEMA/index/log 重写、断链修复、lint 脚本、自动 ingester、双 Cron 调度。
 - SCHEMA.md：从 OpenClaw 导向改为四大领域（投资/政策/健康/系统），118 行
 - |
+| [[comparisons/会话纪要_2026-06-09-MemoryCachingRNN论文.md]] | comparison | 谷歌/CMU 联合团队提出 "Memory Caching (MC)" 技术，让 RNN 的内存容量可以随序列长度动态增长，在保持 O(L) 计算复杂度的同时接近 Transformer 的检索性能。这是近年来最实用的 RNN 改进方案之一，可能改变长上下文 AI 的架构选择。
+- **标题**：M |
