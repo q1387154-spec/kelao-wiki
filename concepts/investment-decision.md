@@ -71,6 +71,6 @@ sources: [finance/stock-portfolio/SKILL.md, concepts/seven-star-evaluation-syste
 - [ ] 记录回测结果到 log.md
 
 ## Related
-- [[concepts/seven-star-evaluation-system]] — 七星评价系统（核心）
+- [[concepts/seven-star-china]] — 七星评价系统（核心）
 - [[entities/stock-portfolio]] — 自选仓持仓
 - [[index]]

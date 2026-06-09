@@ -31,7 +31,6 @@ title: Wiki Index
 | [[entities/zhong-ji-xu-chuang]] | entity | 中际旭创（AI 光模块） |
 | [[concepts/duan-yongping-mind]] | concept | 段永平·本分（未来现金流） |
 | [[concepts/buffett-mind]] | concept | 巴菲特·护城河（竞争壁垒） |
-| [[concepts/munger-mind]] | concept | 芒格·逆向（别人恐惧我贪婪） |
 | [[concepts/lin-yuan-mind]] | concept | 林园·嘴巴生意（人口结构） |
 | [[concepts/abel-mind]] | concept | 阿贝尔·安全边际 |
 | [[concepts/portfolio-seven-star-report-2026-06-08]] | concept | 最新持仓评分（2026-06-08） |
@@ -74,9 +73,9 @@ title: Wiki Index
 
 | 领域 | 页面 |
 |------|------|
-| 投资 | [[concepts/seven-star-china]] · [[concepts/seven-star-global]] · [[concepts/investment-framework]] · [[concepts/克劳三轨迭代选股方法论]] |
+| 投资 | [[concepts/seven-star-china]] · [[concepts/seven-star-global]] · [[concepts/investment-framework]] · [[concepts/克劳三轨迭代选股方法论]] · [[concepts/karpathy-llm-wiki]] |
 | 思维人物 | [[concepts/duan-yongping-mind]] · [[concepts/buffett-mind]] · [[concepts/lin-yuan-mind]] · [[concepts/abel-mind]] |
-| 系统 | [[concepts/cron-system]] · [[concepts/hermes-config]] · [[concepts/skill-management]] · [[concepts/memory-system]] · [[concepts/karpathy-llm-wiki]] |
+| 系统 | [[concepts/cron-system]] · [[concepts/hermes-config]] · [[concepts/skill-management]] · [[concepts/memory-system]] |
 | 健康 | [[concepts/health-tracking]] |
 | 政策 | [[concepts/policy-system]] |
 

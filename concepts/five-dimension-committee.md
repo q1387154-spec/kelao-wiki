@@ -11,7 +11,7 @@ replaced_by: [[concepts/seven-star-china]] · [[concepts/seven-star-global]]
 
 # 五维投资委员会
 
-> ⚠️ **已废弃** — 2026-06-07 被[[七星评价系统·中国版]](../seven-star-china)和[[七星评价系统·国际版]](../seven-star-global)替代。
+> ⚠️ **已废弃** — 2026-06-07 被[[concepts/seven-star-china]](../seven-star-china)和[[concepts/seven-star-global]](../seven-star-global)替代。
 > 保留此页作为历史记录和思维参考。
 
 ## 缘起

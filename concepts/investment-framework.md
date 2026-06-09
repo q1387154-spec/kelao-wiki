@@ -30,7 +30,7 @@ sources: [finance/stock-portfolio/SKILL.md, concepts/seven-star-evaluation-syste
 **决策规则**：≥8.5分果断买 / 7.5-8.4买入 / 6.5-7.4观察 / <5.5不碰
 **一票否决**：政策≤2 或 风险≤2 或 模式≤2 → 直接淘汰
 
-详见：[[concepts/seven-star-evaluation-system]]
+详见：[[concepts/seven-star-china]]
 
 ## 辅助工具
 
@@ -72,7 +72,7 @@ sources: [finance/stock-portfolio/SKILL.md, concepts/seven-star-evaluation-syste
 - 2026-04：三轨猎手策略（段永平+芒格+巴菲特）
 
 ## Related
-- [[concepts/seven-star-evaluation-system]] — 七星评价系统（核心）
+- [[concepts/seven-star-china]] — 七星评价系统（核心）
 - [[concepts/investment-decision]] — 投资决策清单
 - [[concepts/five-dimension-committee]] — 五维委员会（历史版本，已废弃）
 - [[entities/stock-portfolio]] — 自选仓持仓

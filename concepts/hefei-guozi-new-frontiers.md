@@ -105,7 +105,7 @@ sources: [21世纪经济报道2026-05-31, 瞭望周刊2025-11, 中国经济周�
 
 ## Related
 
-- [[concepts/seven-star-evaluation-system]] — 七星评价系统（合肥国资可作为D1政策维度实战案例）
+- [[concepts/seven-star-china]] — 七星评价系统（合肥国资可作为D1政策维度实战案例）
 - [[concepts/investment-framework]] — A股投资体系
 - [[entities/byd]] — 比亚迪分析
 - [[index]]
