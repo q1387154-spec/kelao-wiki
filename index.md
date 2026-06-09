@@ -1,0 +1,120 @@
+---
+title: Wiki Index
+---
+# Wiki Index
+
+> 克劳知识库目录。LLM 查询时先读此文件定位相关页面，再深挖。
+>
+> 最后更新：2026-06-09 | 总页面数：60+
+
+---
+
+## 按领域浏览
+
+### 投资 📈
+
+| 页面 | 类型 | 摘要 |
+|------|------|------|
+| [[entities/stock-portfolio]] | entity | 8 只自选股持仓 + 三轨猎手策略 |
+| [[concepts/seven-star-china]] | concept | ⭐ 七星系统·中国版 v1.1（A 股/港股） |
+| [[concepts/seven-star-global]] | concept | ⭐ 七星系统·国际版 v1.0（美股/全球） |
+| [[concepts/investment-framework]] | concept | 投资体系总览（三轨猎手 + 七星系统） |
+| [[concepts/investment-decision]] | concept | 投资决策清单（买卖前过此清单） |
+| [[concepts/克劳三轨迭代选股方法论]] | concept | 三轨迭代选股 v3.0（四维共振） |
+| [[entities/liuli-health]] | entity | 刘理健康档案（含 BMI/运动/饮食） |
+| [[entities/zhao-shang-bank]] | entity | 招商银行（持仓中，零售银行龙头） |
+| [[entities/byd]] | entity | 比亚迪（新能源车龙头） |
+| [[entities/ning-de-shi-dai]] | entity | 宁德时代（动力电池龙头） |
+| [[entities/603589-口子窖]] | entity | 口子窖（高股息观察） |
+| [[entities/688017-绿的谐波]] | entity | 绿的谐波（谐波减速器） |
+| [[entities/zhong-an-peace]] | entity | 中国平安（历史观察） |
+| [[entities/zhong-ji-xu-chuang]] | entity | 中际旭创（AI 光模块） |
+| [[concepts/duan-yongping-mind]] | concept | 段永平·本分（未来现金流） |
+| [[concepts/buffett-mind]] | concept | 巴菲特·护城河（竞争壁垒） |
+| [[concepts/munger-mind]] | concept | 芒格·逆向（别人恐惧我贪婪） |
+| [[concepts/lin-yuan-mind]] | concept | 林园·嘴巴生意（人口结构） |
+| [[concepts/abel-mind]] | concept | 阿贝尔·安全边际 |
+| [[concepts/portfolio-seven-star-report-2026-06-08]] | concept | 最新持仓评分（2026-06-08） |
+| [[concepts/global-stock-screening-2026-06-08]] | concept | 全球股票扫描（泡泡玛特/鸣鸣很忙/Dell/Micron） |
+
+### 政策 📋
+
+| 页面 | 类型 | 摘要 |
+|------|------|------|
+| [[concepts/policy-system]] | concept | 上海/青浦区政策申报体系总览 |
+| [[concepts/policy-radar-2026-06-09]] | concept | 📡 Policy Radar 每日扫描（2026-06-09） |
+| [[entities/603589-口子窖]] | entity | 含政策申报相关分析 |
+
+### 健康 💚
+
+| 页面 | 类型 | 摘要 |
+|------|------|------|
+| [[entities/liuli-health]] | entity | 刘理健康档案（BMI 25.6→目标 60kg） |
+| [[entities/xuxiong-health]] | entity | 徐雄健康档案（颈椎痛/太阳少阳合病） |
+| [[concepts/health-tracking]] | concept | 健康追踪模板（日报/周报） |
+
+### 系统 🔧
+
+| 页面 | 页面 | 类型 | 摘要 |
+|------|------|------|------|
+| [[entities/克劳系统配置]] | entity | 克劳系统配置快照 |
+| [[concepts/cron-system]] | concept | Cron 任务体系（备份/简报/政策雷达/选股/健康） |
+| [[concepts/hermes-config]] | concept | Hermes 技术配置（模型/Skill/Cron/MCP） |
+| [[concepts/skill-management]] | concept | Skill 库管理 |
+| [[entities/obsidian-cli]] | entity | Obsidian CLI 操作指南 |
+| [[concepts/obsidian-cli]] | concept | Obsidian CLI 使用规范 |
+| [[concepts/memory-system]] | concept | 记忆架构（两层：wiki + 内置 memory） |
+| [[concepts/karpathy-llm-wiki]] | concept | Karpathy LLM Wiki 方法论 |
+
+---
+
+## 按类型浏览
+
+### Concepts（方法论/框架）
+
+| 领域 | 页面 |
+|------|------|
+| 投资 | [[concepts/seven-star-china]] · [[concepts/seven-star-global]] · [[concepts/investment-framework]] · [[concepts/克劳三轨迭代选股方法论]] |
+| 思维人物 | [[concepts/duan-yongping-mind]] · [[concepts/buffett-mind]] · [[concepts/lin-yuan-mind]] · [[concepts/abel-mind]] |
+| 系统 | [[concepts/cron-system]] · [[concepts/hermes-config]] · [[concepts/skill-management]] · [[concepts/memory-system]] · [[concepts/karpathy-llm-wiki]] |
+| 健康 | [[concepts/health-tracking]] |
+| 政策 | [[concepts/policy-system]] |
+
+### Entities（具体实体）
+
+| 领域 | 页面 |
+|------|------|
+| 股票 | [[entities/stock-portfolio]] · [[entities/zhao-shang-bank]] · [[entities/byd]] · [[entities/ning-de-shi-dai]] · [[entities/603589-口子窖]] · [[entities/688017-绿的谐波]] · [[entities/zhong-an-peace]] · [[entities/zhong-ji-xu-chuang]] |
+| 人物/健康 | [[entities/liuli-health]] · [[entities/xuxiong-health]] |
+| 系统 | [[entities/克劳系统配置]] · [[entities/obsidian-cli]] |
+
+### Comparisons（对比分析）
+
+- [[comparisons/memory-tools]] — Agent 记忆工具对比
+
+### Queries（Dataview 查询）
+
+- [[queries/investment-overview]] — 投资知识库总览
+- [[queries/mind-network]] — 思维人物关系图
+
+---
+
+## Raw Sources（原始文档）
+
+| 类型 | 文件 |
+|------|------|
+| 旧会话纪要 | raw/articles/daily_summary-2026-04-{18,19,22,23,24,26}.md（6 篇） |
+| 旧 Schema | raw/articles/SOUL_WIKI_SCHEMA.md |
+| 回测数据 | raw/2026四档股票筛选与K线回测.md · raw/2026年美股港股A股筛选与K线回测.md |
+
+---
+
+## 模板
+
+- [[templates/entity-template]] — 实体页模板
+- [[templates/concept-template]] — 概念页模板
+
+## Related
+
+- [[SCHEMA]] — Wiki Schema（结构与操作规范）
+- [[log]] — Wiki Log（操作日志）
