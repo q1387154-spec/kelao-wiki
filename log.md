@@ -636,3 +636,12 @@
 
 ## [2026-06-09 21:43] system | 自动 ingester
 - 新建 1 页，更新 0 页，跳过 0 个文件
+
+## [2026-06-09 22:53] ingest | 会话纪要 2026 06 09 VisionBananaVsVJEPAXxx
+- 新建concept页 → concepts/会话纪要_2026-06-09-VisionBananaVsVJEPAXxx.md（research）
+
+## [2026-06-09 22:53] ingest | 会话纪要 2026 06 09 量化周度复盘Markdown排版
+- 新建entity页 → entities/会话纪要_2026-06-09-量化周度复盘Markdown排版.md（investment）
+
+## [2026-06-09 22:53] system | 自动 ingester
+- 新建 2 页，更新 0 页，跳过 0 个文件

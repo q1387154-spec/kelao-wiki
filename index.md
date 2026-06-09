@@ -128,3 +128,9 @@ title: Wiki Index
 - **标题**：M |
 | [[concepts/会话纪要_2026-06-09-Karpathyautoresearch.md]] | concept | Andrej Karpathy 在 GitHub 开源了 autoresearch 项目，5天获2.5万star。核心是让 AI 自主完成"想法→改代码→跑实验→分析结果"的科研循环。三文件架构极其极简：train.py（改）、prepare.py（只读）、program.md（指令）。每次实验限5 |
 | [[entities/会话纪要_2026-06-09-Karpathy项目全景.md]] | entity | Andrej Karpathy 是 AI 领域最重要的开源推动者之一。从 Tesla Autopilot 到 OpenAI，再到 Stanford 教学、Eureka Labs，他的项目覆盖了计算机视觉、LLM 训练、AI 教育、自主研究等全栈。本文按时间线整理他的核心项目，并评估与我们研究的关系。 |
+| [[concepts/会话纪要_2026-06-09-VisionBananaVsVJEPAXxx.md]] | concept | Google DeepMind 发布 Vision Banana，证明"图像生成器可以通用视觉学习者"——把 Nano Banana Pro 微调为能做分割/深度估计等多任务的通用视觉模型。同期杨立昆在 Vivatech 发布 V-JEPA 2，是首个在视频上训练的视频世界模型。两者都来自顶级 AI |
+| [[entities/会话纪要_2026-06-09-量化周度复盘Markdown排版.md]] | entity | - 📈 **本周强势**: 工商银行 **+2.72%**
+- 📉 **本周弱势**: 赛力斯 **-11.70%**，腾讯 **-5.90%**
+- 🔴 **赛力斯距止损仅3.9%**，已触发卖出信号
+1. 🔴 **赛力斯止损**：已触发卖出信号，需无条件执行
+2. ⚠️ **移动H止损位**：7 |
