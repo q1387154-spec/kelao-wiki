@@ -584,3 +584,37 @@
   entities\克劳系统配置.md（无 frontmatter）
 
 ⚠️ 发现 **9 个待处理问题**。
+
+## [2026-06-09 20:19] lint | 每周 Wiki 健康检查
+
+### 断链 ⚠️
+  concepts\karpathy-llm-wiki.md → [[wikilinks]]
+
+### 过时页面 ✅
+✅ 无过时页面
+
+### 缺少 frontmatter ⚠️
+  concepts\global-stock-screening-2026-06-08-v2.md（无 frontmatter）
+  concepts\global-stock-screening-2026-06-08.md（无 frontmatter）
+  concepts\policy-radar-2026-06-09.md（无 frontmatter）
+  concepts\portfolio-seven-star-report-2026-06-08.md（无 frontmatter）
+  concepts\克劳三轨迭代选股方法论.md（无 frontmatter）
+  entities\A股2026下半年三类收益预测.md（无 frontmatter）
+  entities\vibe-trading-screening-20260606.md（无 frontmatter）
+  entities\vibe-trading-screening-report.md（无 frontmatter）
+  entities\vibe-trading-全球股市筛选报告-20260606.md（无 frontmatter）
+  entities\克劳系统配置.md（无 frontmatter）
+
+⚠️ 发现 **9 个待处理问题**。
+
+## [2026-06-09 20:51] ingest | 会话纪要 2026 06 09 wiki改造
+- 新建concept页 → concepts/会话纪要_2026-06-09-wiki改造.md（investment）
+
+## [2026-06-09 20:51] system | 自动 ingester
+- 新建 0 页，更新 1 页，跳过 0 个文件
+
+## [2026-06-09 20:58] ingest | 会话纪要 2026 06 09 wiki全自动改造
+- 新建entity页 → entities/会话纪要_2026-06-09-wiki全自动改造.md（investment）
+
+## [2026-06-09 20:58] system | 自动 ingester
+- 新建 1 页，更新 0 页，跳过 0 个文件

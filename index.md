@@ -117,3 +117,10 @@ title: Wiki Index
 
 - [[SCHEMA]] — Wiki Schema（结构与操作规范）
 - [[log]] — Wiki Log（操作日志）
+
+| [[concepts/会话纪要_2026-06-09-wiki改造.md]] | concept | 完成 Karpathy LLM Wiki 改造，重写 SCHEMA.md、index.md、log.md，新增 wiki_lint.py 和 wiki_auto_ingest.py。
+- 重写 SCHEMA.md 从 OpenClaw 导向改为四大领域（投资/政策/健康/系统）
+- 修复 index |
+| [[entities/会话纪要_2026-06-09-wiki全自动改造.md]] | entity | 完成 Karpathy LLM Wiki 从静态仓库到自动运维系统的完整改造。包括 SCHEMA/index/log 重写、断链修复、lint 脚本、自动 ingester、双 Cron 调度。
+- SCHEMA.md：从 OpenClaw 导向改为四大领域（投资/政策/健康/系统），118 行
+- |
