@@ -126,3 +126,5 @@ title: Wiki Index
 - |
 | [[comparisons/会话纪要_2026-06-09-MemoryCachingRNN论文.md]] | comparison | 谷歌/CMU 联合团队提出 "Memory Caching (MC)" 技术，让 RNN 的内存容量可以随序列长度动态增长，在保持 O(L) 计算复杂度的同时接近 Transformer 的检索性能。这是近年来最实用的 RNN 改进方案之一，可能改变长上下文 AI 的架构选择。
 - **标题**：M |
+| [[concepts/会话纪要_2026-06-09-Karpathyautoresearch.md]] | concept | Andrej Karpathy 在 GitHub 开源了 autoresearch 项目，5天获2.5万star。核心是让 AI 自主完成"想法→改代码→跑实验→分析结果"的科研循环。三文件架构极其极简：train.py（改）、prepare.py（只读）、program.md（指令）。每次实验限5 |
+| [[entities/会话纪要_2026-06-09-Karpathy项目全景.md]] | entity | Andrej Karpathy 是 AI 领域最重要的开源推动者之一。从 Tesla Autopilot 到 OpenAI，再到 Stanford 教学、Eureka Labs，他的项目覆盖了计算机视觉、LLM 训练、AI 教育、自主研究等全栈。本文按时间线整理他的核心项目，并评估与我们研究的关系。 |
