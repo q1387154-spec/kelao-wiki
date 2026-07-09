@@ -1,0 +1,59 @@
+# ============================================
+# Kelao Wiki — 可移植架构骨架
+# Fork 后只需替换本文件中的内容页
+# ============================================
+
+# ---- 核心骨架（必须追踪）----
+!README.md
+!SCHEMA.md
+!SKILL.md
+!OBSIDIAN-GUIDE.md
+!index.md
+
+# scripts/（环境变量化，可直接使用）
+!scripts/
+!scripts/*.py
+
+# templates/
+!templates/
+!templates/*.md
+
+# archive/（空目录结构，不含个人内容）
+!archive/
+
+# ---- 个人内容（Fork 后删除或替换）----
+# 投资研究
+entities/
+concepts/
+comparisons/
+queries/
+
+# 原始素材与会话记录
+raw/
+sources/
+
+# 诊断报告
+diagnostics/
+
+# archive 中的个人内容（示例数据，Fork 后删除）
+archive/deprecated/
+archive/raw_articles_old/
+archive/raw_notes_old/
+archive/sources-ingested/
+
+# ---- 系统文件（不追踪）----
+# Obsidian 工作目录
+.obsidian/
+
+# 操作日志（包含个人隐私数据）
+log.md
+
+# Hermes memories（个人记忆）
+MEMORY.md
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+__pycache__/
+*.pyc

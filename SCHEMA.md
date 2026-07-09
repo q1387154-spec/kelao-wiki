@@ -1,59 +1,11 @@
 ---
 title: Wiki Schema
+created: 2026-06-09
+updated: 2026-07-07
+type: meta
+tags: [meta, wiki]
 ---
-# Wiki Schema
 
-> 克劳 Wiki 结构与操作规范。LLM 是程序员，人是审核者。
-
-## 1. Domain
-
-覆盖四大领域：
-
-| 领域 | 内容范围 | 示例 |
-|------|---------|------|
-| 投资 | 持仓分析/选股方法论/思维人物框架/市场研判 | 七星评分/三轨猎手/段永平心智 |
-| 政策 | 申报窗口/deadline/关联度评分/行业政策 | 青浦服务业引导资金/低空经济措施 |
-| 健康 | 体重/饮食/运动/中医方剂/用药记录 | BMI追踪/荨麻疹方案/防风通圣丸 |
-| 系统 | Hermes 配置/Cron/Skill/Gateway/技术栈 | config.yaml/gateway 编码/agent 配置 |
-
-**领域标签**：`investment` / `policy` / `health` / `system`
-
-## 2. Directory Structure
-
-```
-C:\Users\liuhanwen664\wiki/
-├── SCHEMA.md              ← 本文件，规则定义
-├── index.md               ← 内容索引（目录+摘要）
-├── log.md                 ←  chronological 操作日志
-├── entities/              ← 具体实体（公司/人物/系统组件/个股）
-├── concepts/              ← 方法论/框架/流程/评分体系
-├── comparisons/           ← 多方案/多源对比（A vs B）
-├── queries/               ← Dataview 查询（可选）
-├── templates/             ← 页面模板
-└── raw/
-    └── sources/           ← 原始文档（论文/报告/会话纪要）
-```
-
-**规则**：
-- 具体实体（股票/人物/系统）→ `entities/`
-- 方法论/框架/评分体系 → `concepts/`
-- 多源对比/冲突 → `comparisons/`
-- 原始文档 → `raw/sources/`
-
-## 3. Naming Convention
-
-- 文件名：全小写，连字符分隔，无空格
-- 格式：`snake-case.md` 或 `kebab-case.md`
-- 示例：`liuli-health.md` / `policy-radar-2026-06-09.md`
-- 日期格式：`YYYY-MM-DD`
-- 个股：`600519-贵州茅台.md`（代码-名称）
-
-## 4. Frontmatter
-
-每个 wiki 页面必须包含：
-
-```yaml
----
 title: 页面标题
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -61,6 +13,9 @@ type: entity | concept | comparison | query | raw
 tags: [domain-tag, sub-tag]
 sources: [raw/sources/source-file.md]
 confidence: high | medium | low
+status: fresh | stale | deprecated   # 可选；stale >30天自动标记
+superseded_by: [新页面路径]            # 可选；标记后自动归档
+stale_reason: 说明文字                  # 可选；说明为何标记stale
 ---
 ```
 
@@ -117,9 +72,15 @@ confidence: high | medium | low
 - 简短描述（谁做了什么，结果如何）
 ```
 
-**action 类型**：`ingest` / `update` / `lint` / `cleanup` / `rebuild` / `system`
+**action 类型**：`ingest` / `update` / `lint` / `cleanup` / `rebuild` / `system` / `layer1-hook`
 
 **查询命令**：`grep "^## \[" log.md | tail -10`
+
+**自动挂钩（2026-06-26 起）**：
+- 每次 Wiki 改动后必须调用 `python ~/.hermes/scripts/wiki_layer1_hook.py <action> <path> --reason "..."`
+- 脚本会自动写 `raw/sources/会话纪要_<日期>_<action>_<path>.md` 和追加 log.md
+- 自动 ingester 每日 02:00 会拾取新写的纪要
+- **不要 append 手动 log 到 log.md 末尾**——hook 脚本会处理，避免时间序列混乱
 
 ## 10. Ingest Workflow
 
@@ -188,18 +149,80 @@ confidence: high | medium | low
 - 涉及多方案对比/选型
 - 涉及股票/政策/行业深度分析
 - 涉及架构/系统设计的技术讨论
-- 对话超过 5 轮且有实质内容
+- 对话超过 3 轮且有实质内容
 - 用户说"研究"/"分析"/"评估"/"存入 Wiki"
+
+**内容价值判断（与触发条件叠加使用，2026-06-26 统一）**：
+- ✅ 入 Wiki：新事实/新数据、新方法/新工具、新决策/新规则
+- ❌ 不入 Wiki：闲聊、元讨论、纠错过程
+- ⚠️ 例外：纠错过程如果产生最终结论（如发现 bug 根因 + 修复方案）→ 写入 wiki 记录
 
 **输出路径：** `raw/sources/会话纪要_YYYY-MM-DD-主题.md`
 **自动 ingest：** 每日 02:00 Cron 自动处理 raw/ → wiki 页面
 
 
-## 11. Lint Checklist（定期执行）
+## 11. 自动维护机制（三层进化）
 
-每次 lint 检查：
-- [ ] 断链（`[[xxx]]` 指向不存在的文件）
-- [ ] 孤立页面（0 个 inbound link）
-- [ ] 过时内容（> 30 天未更新的政策/股价页面）
-- [ ] 重复页面（相似内容的 entity/concept）
-- [ ] 缺失交叉引用
+### Layer 1：任务前后挂钩（每次对话，LLM 执行）
+
+**前置检查**：
+1. 读 `~/wiki/log.md` 最后 10 条 → 了解最近干了什么
+2. 搜索 `~/wiki/` 相关页面 → 避免重复造轮
+3. 如果已有相关页面 → 读内容，作为上下文
+
+**后置更新**：
+1. 新知识 → 先查已有页面，能更新就不新建
+2. 更新旧页面 → bump `updated` 日期 + 追加内容
+3. 新建页面 → 检查是否与已有页面重复/关联，加反向链接
+4. 写一行到 `log.md`
+
+**触发条件**（自动执行，不需要用户指定）：
+- 任何涉及投资/政策/健康/系统配置的实质讨论
+- 任何超过 3 轮对话的深入分析
+- 任何 Cron 任务执行结果
+- 任何新信息覆盖旧信息（矛盾/更新）
+
+**内容价值判断（统一标准，见前文 AutoResearch Loop 部分）**：
+- ✅ 新事实/新数据、新方法/新工具、新决策/新规则 → 写入
+- ❌ 闲聊、元讨论、纠错过程 → 不写入（除非有最终结论）
+
+### Layer 2：Cron 每周维护（周日 03:00）
+
+脚本：`wiki_maintenance.py`（`~/.hermes/scripts/wiki_maintenance.py`）
+
+| 检查项 | 动作 |
+|---|---|
+| 断链 | `[[xxx]]` 指向不存在的文件 → 报告列表 |
+| 孤立页面 | 0 个 inbound link → 标记 `status: orphan` |
+| 过时内容 | >7 天未更新 → 报告列表 |
+| 重复检测 | 相似标题/内容 → 输出合并建议 |
+| 缺失 frontmatter | 报告列表 |
+| raw 清理 | ingest 后 >3 天的 raw 文件 → 归档到 archive/raw/ |
+| index.md 重建 | 重新扫描全目录，更新索引 |
+
+### Layer 3：月度知识收敛（每月 1 日 03:00）
+
+脚本：`wiki_converge.py`（`~/.hermes/scripts/wiki_converge.py`）
+
+| 动作 | 条件 |
+|---|---|
+| 死页面候选 | stale >30天 + 0 inbound → 报告 |
+| **已废弃标记** | `superseded_by` 字段 → 自动归档到 `archive/deprecated/` |
+| **合并候选** | 标题相似度 >70% → 报告（需人工审批） |
+| **反向链接补全** | 新页面 → 扫描所有旧页面自动补全 |
+
+> ✅ Layer 3 自动归档已废弃页面（`superseded_by` 标记），合并候选和死页面删除仍需人工审批。
+
+## Tag Mapping (auto-migration)
+
+When ingesting new pages, use the canonical tags above. If a page was
+written with non-canonical tags (e.g., `A-share`, `hk-stock`, `karpathy`),
+they are auto-mapped to canonical tags during lint:
+
+- `A-share` → `investment`
+- `hk-stock` → `investment`
+- `karpathy` → `ai`
+- `hermes` → `hermes` (already canonical)
+- `csm` → `investment`
+- `medication` → `health`
+- (full mapping table in `wiki_lint_full.py`)

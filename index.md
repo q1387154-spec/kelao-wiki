@@ -1,149 +1,268 @@
 ---
 title: Wiki Index
+created: 2026-06-09
+updated: 2026-07-08
+type: meta
+tags: [meta, wiki]
+---
+
+---
+title: Wiki Index
 ---
 # Wiki Index
 
-> 克劳知识库目录。LLM 查询时先读此文件定位相关页面，再深挖。
->
-> 最后更新：2026-06-09 | 总页面数：60+
+> 克劳知识库目录。最后更新：2026-07-08 | 自动生成
 
 ---
 
-## 按领域浏览
+## root/ (6 页)
 
-### 投资 📈
-
-| 页面 | 类型 | 摘要 |
+| 页面 | 类型 | 标签 |
 |------|------|------|
-| [[entities/stock-portfolio]] | entity | 8 只自选股持仓 + 三轨猎手策略 |
-| [[concepts/seven-star-china]] | concept | ⭐ 七星系统·中国版 v1.1（A 股/港股） |
-| [[concepts/seven-star-global]] | concept | ⭐ 七星系统·国际版 v1.0（美股/全球） |
-| [[concepts/investment-framework]] | concept | 投资体系总览（三轨猎手 + 七星系统） |
-| [[concepts/investment-decision]] | concept | 投资决策清单（买卖前过此清单） |
-| [[concepts/克劳三轨迭代选股方法论]] | concept | 三轨迭代选股 v3.0（四维共振） |
-| [[entities/liuli-health]] | entity | 刘理健康档案（含 BMI/运动/饮食） |
-| [[entities/zhao-shang-bank]] | entity | 招商银行（持仓中，零售银行龙头） |
-| [[entities/byd]] | entity | 比亚迪（新能源车龙头） |
-| [[entities/ning-de-shi-dai]] | entity | 宁德时代（动力电池龙头） |
-| [[entities/603589-口子窖]] | entity | 口子窖（高股息观察） |
-| [[entities/688017-绿的谐波]] | entity | 绿的谐波（谐波减速器） |
-| [[entities/zhong-an-peace]] | entity | 中国平安（历史观察） |
-| [[entities/zhong-ji-xu-chuang]] | entity | 中际旭创（AI 光模块） |
-| [[concepts/duan-yongping-mind]] | concept | 段永平·本分（未来现金流） |
-| [[concepts/buffett-mind]] | concept | 巴菲特·护城河（竞争壁垒） |
-| [[concepts/lin-yuan-mind]] | concept | 林园·嘴巴生意（人口结构） |
-| [[concepts/abel-mind]] | concept | 阿贝尔·安全边际 |
-| [[concepts/portfolio-seven-star-report-2026-06-08]] | concept | 最新持仓评分（2026-06-08） |
-| [[concepts/global-stock-screening-2026-06-08]] | concept | 全球股票扫描（泡泡玛特/鸣鸣很忙/Dell/Micron） |
+| [[MEMORY]] | concept | - |
+| [[OBSIDIAN-GUIDE]] | guide | [obsidian, tools, wiki, knowledge-management] |
+| [[SKILL]] | concept | [wiki, knowledge, routing, entry-point] |
+| [[session-to-raw-hook]] | concept | - |
+| [[知识进化指南]] | concept | - |
+| [[知识进化看板]] | meta | [wiki, dashboard, meta, evolution] |
 
-### 政策 📋
+## comparisons/ (1 页)
 
-| 页面 | 类型 | 摘要 |
+| 页面 | 类型 | 标签 |
 |------|------|------|
-| [[concepts/policy-system]] | concept | 上海/青浦区政策申报体系总览 |
-| [[concepts/policy-radar-2026-06-09]] | concept | 📡 Policy Radar 每日扫描（2026-06-09） |
-| [[entities/603589-口子窖]] | entity | 含政策申报相关分析 |
+| [[comparisons\memory-tools]] | comparison | [tech, comparison, ai] |
 
-### 健康 💚
+## queries/ (1 页)
 
-| 页面 | 类型 | 摘要 |
+> 预编译查询页面——回答过的跨会话问题，下次直接读答案不重新推理。
+
+| 页面 | 类型 | 说明 |
 |------|------|------|
-| [[entities/liuli-health]] | entity | 刘理健康档案（BMI 25.6→目标 60kg） |
-| [[entities/xuxiong-health]] | entity | 徐雄健康档案（颈椎痛/太阳少阳合病） |
-| [[concepts/health-tracking]] | concept | 健康追踪模板（日报/周报） |
+| [[queries\wiki-memory-linkage]] | query | Wiki 与 Memory 联动机制 |
 
-### 系统 🔧
+## sources/ (1 页)
 
-| 页面 | 页面 | 类型 | 摘要 |
-|------|------|------|------|
-| [[entities/克劳系统配置]] | entity | 克劳系统配置快照 |
-| [[concepts/cron-system]] | concept | Cron 任务体系（备份/简报/政策雷达/选股/健康） |
-| [[concepts/hermes-config]] | concept | Hermes 技术配置（模型/Skill/Cron/MCP） |
-| [[concepts/skill-management]] | concept | Skill 库管理 |
-| [[entities/obsidian-cli]] | entity | Obsidian CLI 操作指南 |
-| [[concepts/obsidian-cli]] | concept | Obsidian CLI 使用规范 |
-| [[concepts/memory-system]] | concept | 记忆架构（两层：wiki + 内置 memory） |
-| [[concepts/karpathy-llm-wiki]] | concept | Karpathy LLM Wiki 方法论 |
+> 源文件摘要索引——原始材料与 wiki 页面的映射关系。
+
+| 页面 | 类型 | 说明 |
+|------|------|------|
+| [[sources\会话纪要索引]] | source-summary | 会话纪要按月分布统计 |
+
+## concepts/ (70 页)
+
+| 页面 | 类型 | 标签 |
+|------|------|------|
+| [[concepts\MEMORY]] | concept | [tech, hermes, memory] |
+| [[concepts\a-share-2026h2-three-returns]] | concept | [ai, investment, meta, policy] |
+| [[concepts\abel-mind]] | concept | [investment, meta] |
+| [[concepts\agi-post-world-2026-06-14]] | concept | [policy] |
+| [[concepts\autoresearch-loop]] | concept | [research, ai] |
+| [[concepts\buffett-mind]] | concept | [investment, meta] |
+| [[concepts\cron-system]] | concept | [tech, hermes, automation, meta] |
+| [[concepts\duan-yongping-mind]] | concept | [investment, meta] |
+| [[concepts\five-dimension-committee]] | meta | [redirect, deprecated, archived] |
+| [[concepts\five-dimension-scoring]] | meta | [redirect, deprecated, archived] |
+| [[concepts\global-stock-screening-2026-06-08-v2]] | concept | [ai, architecture, investment] |
+| [[concepts\global-stock-screening-2026-06-08]] | meta | [redirect, deprecated, archived] |
+| [[concepts\health-tracking]] | concept | [health, meta] |
+| [[concepts\huang-mei-tian-guide]] | concept | [health, season, environment, july-2026] |
+| [[concepts\huang-mei-mold-sop]] | concept | [health, season, environment, mold, july-2026, sop] |
+| [[concepts\huawei-gpu-chip-layout]] | concept | [ai, hardware, huawei, ascend, atlas, investment, july-2026] |
+| [[concepts\wenjie-vs-byd-vs-tesla-2026]] | concept | [auto, ev, comparison, wenjie, byd, tesla, july-2026] |
+| [[concepts\hongmeng-partners-sailis-vs-jianghuai]] | concept | [auto, comparison, huawei, hongmeng-zhixing, sailis, jianghuai, july-2026] |
+| [[concepts\sailis-revenue-breakdown-2026]] | concept | [revenue, business-model, sailis, yinwang, july-2026] |
+| [[concepts\sailis-vs-xiaopeng-vs-li-vs-nio-2026]] | concept | [auto, comparison, sailis, nio, xpeng, li, july-2026] |
+| [[concepts\pangu-2-tech-principle]] | concept | [ai, huawei, pangu, model, july-2026] |
+| [[concepts\pangu-vs-deepseek-positioning]] | concept | [ai, comparison, pangu, deepseek, ascend, july-2026] |
+| [[concepts\yinwang-valuation-2026]] | concept | [auto, huawei, intelligent-driving, valuation, july-2026] |
+| [[concepts\hefei-guozi-new-frontiers]] | concept | [investment, meta] |
+| [[concepts\hermes-config]] | concept | [tech, hermes, meta, tools] |
+| [[concepts\hermes-weixin-multi-account]] | concept | [hermes, gateway, weixin, wechat, multi-account, open-source-contribution] |
+| [[concepts\hermes-weixin-multiplex-20260623]] | concept | - |
+| [[concepts\hermes自进化方案-v1-v3]] | concept | [hermes, architecture, meta, evolution] |
+| [[concepts\investment-decision]] | concept | [investment, meta, policy] |
+| [[concepts\investment-framework]] | concept | [investment, meta] |
+| [[queries\investment-overview-query]] | query | [investment] |
+| [[concepts\karpathy-llm-wiki]] | concept | [ai, meta] |
+| [[concepts\lin-yuan-mind]] | concept | [investment, meta] |
+| [[concepts\liuli-tuning-plan-v8]] | concept | [health, tcm, plan] |
+| [[concepts\memory-system]] | concept | [ai, hermes, meta] |
+| [[concepts\memory-vs-wiki-boundary]] | concept | [hermes, memory, wiki, meta, decision] |
+| [[queries\mind-network-query]] | query | [investment] |
+| [[concepts\munger-mind]] | concept | [investment, meta] |
+| [[concepts\mind-orchestrator]] | concept | [meta, nuwa] |
+| [[concepts\obsidian-cli-操作规范]] | concept | [obsidian, cli, 操作规范, 知识管理] |
+| [[concepts\ontology-本体反思-老刘说nlp-20260627]] | concept | [ai, nlp, ontology, philosophy, knowledge-base] |
+| [[concepts\policy-radar-2026-06-09]] | concept | [policy, hermes] |
+| [[concepts\policy-system]] | concept | [policy, meta] |
+| [[concepts\portfolio-seven-star-report-2026-06-07]] | concept | [investment, meta] |
+| [[concepts\portfolio-seven-star-report-2026-06-08]] | concept | [architecture, investment] |
+| [[concepts\research-2026-06-12-alphagbm]] | concept | [investment] |
+| [[concepts\research-loop-tcm-调优]] | concept | [methodology, tcm, health] |
+| [[concepts\self-evolution-v3-3-2026-07-02]] | concept | [system] |
+| [[concepts\serenity-industry-chain-framework]] | pattern | [serenity, 供应链, 卡点, 投资研究, Skill] |
+| [[concepts\serenity-sailis-2026-07-02]] | pattern | [serenity, 赛力斯, 供应链, 卡点, 华为, 研究] |
+| [[concepts\session-to-raw-hook-2026-07-03]] | concept | [system, wiki, automation, hermes] |
+| [[concepts\seven-star-china]] | concept | [investment, meta] |
+| [[concepts\seven-star-global]] | concept | [investment, meta] |
+| [[concepts\seven-star-scoring-2026-06-23]] | concept | [investment] |
+| [[concepts\skill-management]] | concept | [tech, hermes, automation] |
+| [[concepts\system-audit-2026-06-09]] | concept | [ai, architecture, health, hermes, investment, meta, policy] |
+| [[concepts\usage-stats-2026-06-09]] | concept | [ai, architecture, hermes] |
+| [[concepts\vibe-trading-screening-20260606]] | concept | [ai] |
+| [[concepts\vibe-trading-screening-report]] | concept | [ai] |
+| [[concepts\wiki-evolution-mechanism]] | concept | [meta, wiki, automation, architecture] |
+| [[concepts\wiki-overview]] | concept | [meta] |
+| [[concepts\克劳三轨迭代选股方法论]] | concept | [investment, meta, policy] |
+| [[concepts\克劳系统配置]] | concept | [ai, architecture, health, hermes, investment, policy, meta] |
+| [[concepts\华为智选车分成模式]] | concept | [华为, 智选车, 分成模式, 赛力斯, 余承东] |
+| [[concepts\已知错误-scan_agent]] | concept | [errors, auto-generated, self-evolution] |
+| [[concepts\已知错误-scan_traceback]] | concept | [errors, auto-generated, self-evolution] |
+| [[concepts\引望投资]] | concept | [引望, 赛力斯, 华为车BU, 战略投资] |
+| [[concepts\循环工程与克劳自主模式架构]] | concept | [architecture, meta, ai, hermes] |
+| [[concepts\系统改动记录_2026-07-03]] | concept | - |
+| [[concepts\赛力斯-可交换债]] | concept | [赛力斯, 可交换债, 控股股东, 财务结构, july-2026] |
+| [[concepts\量化报告排版格式规范]] | concept | - |
+
+## entities/ (42 页)
+
+| 页面 | 类型 | 标签 |
+|------|------|------|
+| [[entities\603589-口子窖]] | entity | [investment, meta] |
+| [[entities\688017-绿的谐波]] | entity | [investment, meta, analysis] |
+| [[entities\byd]] | entity | [investment, meta] |
+| [[entities\hermes系统改造记录-2026-07-07]] | entity | [meta, hermes, system, self-evolution] |
+| [[entities\liuli-health]] | entity | [health, meta] |
+| [[entities\huagong-technology]] | entity | [stock, hardware, optical-module, huawei, ascend, july-2026] |
+| [[entities\zhongji-xuchuang]] | entity | [stock, hardware, optical-module, ai, july-2026] |
+| [[entities\liuli-tuning-v8-2026-06-22]] | entity | [health] |
+| [[entities\ning-de-shi-dai]] | entity | [investment, meta] |
+| [[entities\obsidian-cli]] | entity | [tools, meta] |
+| [[entities\research-2026-06-10-openmythos]] | entity | [research] |
+| [[entities\research-2026-06-17-timesfm-25]] | entity | [research] |
+| [[entities\stock-portfolio]] | entity | [investment] |
+| [[entities\xuxiong-health]] | entity | [health, meta] |
+| [[entities\xuxiong-identity]] | entity | [identity, meta, 徐雄] |
+| [[entities\zhao-shang-bank]] | entity | [investment] |
+| [[entities\zhong-an-peace]] | entity | [investment] |
+| [[entities\zhong-ji-xu-chuang]] | entity | [investment, tech, meta] |
+| [[entities\会话纪要_2026-06-09-wiki全自动改造]] | entity | [investment] |
+| [[entities\会话纪要_2026-06-09-投资委员会成员持仓追踪]] | entity | [investment] |
+| [[entities\会话纪要_2026-06-26_create_concepts_华为智选车分成模式_20260626_173415]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_create_concepts_引望投资_20260626_173413]] | entity | [investment] |
+| [[entities\会话纪要_2026-06-26_create_concepts_赛力斯-可交换债_20260626_173410]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_create_entities_研究-2026-06-26-赛力斯深度研究_20260626_173417]] | entity | [research] |
+| [[entities\会话纪要_2026-06-26_create_scripts_wiki_layer1_hook.py_20260626_171658]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_update_SCHEMA_20260626_171701]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_update_concepts_obsidian-cli_20260626_171649]] | entity | [system] |
+| [[entities\会话纪要_2026-06-26_update_concepts_wiki-evolution-mechanism_20260626_171652]] | entity | [research] |
+| [[entities\会话纪要_2026-06-26_update_index_20260626_171704]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_update_log_20260626_171646]] | entity | [research] |
+| [[entities\会话纪要_2026-06-26_update_log_20260626_171656]] | entity | [other] |
+| [[entities\会话纪要_2026-06-26_微信_赛力斯深度研究]] | entity | [research] |
+| [[entities\会话纪要_20260703_173603_mr4otzl3no4pr0]] | entity | [research] |
+| [[entities\会话纪要_20260703_173823_mr4otzl3no4pr0]] | entity | [research] |
+| [[entities\余承东]] | entity | [人物, 华为, 智选车] |
+| [[entities\研究-2026-06-11-赛力斯深度研究]] | meta | [redirect, deprecated, archived] |
+| [[entities\研究-2026-06-12-赛力斯K线分析与操作建议]] | meta | [redirect, deprecated, archived] |
+| [[entities\研究-2026-06-17-赛力斯深度分析]] | meta | [redirect, deprecated, archived] |
+| [[entities\研究-2026-06-25-赛力斯深度研究]] | entity | [investment] |
+| [[entities\研究-2026-06-26-赛力斯深度研究]] | entity | [investment, research, 赛力斯, 微信session] |
+| [[entities\自进化周报_2026-07-01_20260701-120805]] | entity | [other] |
+| [[entities\自进化周报_2026-07-02_20260702-000639]] | entity | [other] |
+| [[entities\赛力斯-601127-深度研究-v2]] | entity | [stock, auto, huawei, wenjie, july-2026] |
+
+## raw\articles/ (2 页)
+
+| 页面 | 类型 | 标签 |
+|------|------|------|
+| [[raw\articles\对话-J-space-克劳架构启发-2026-07-07]] | raw | [ai, architecture, j-space, hermes, consciousness, gnw] |
+| [[raw\articles\辩论-J-space-全球工作空间-认知科学评审-2026-07-07]] | raw | [ai, neuroscience, consciousness, global-workspace, j-space, research] |
+
+## templates/ (3 页)
+
+| 页面 | 类型 | 标签 |
+|------|------|------|
+| [[templates\comparison-template]] | comparison | [comparison] |
+| [[templates\concept-template]] | concept | [investment, policy, system, health] |
+| [[templates\entity-template]] | entity | [investment, health, system] |
 
 ---
+> 自动生成于 2026-07-07。手动修改会被覆盖。
 
-## 按类型浏览
-
-### Concepts（方法论/框架）
-
-| 领域 | 页面 |
-|------|------|
-| 投资 | [[concepts/seven-star-china]] · [[concepts/seven-star-global]] · [[concepts/investment-framework]] · [[concepts/克劳三轨迭代选股方法论]] · [[concepts/karpathy-llm-wiki]] |
-| 思维人物 | [[concepts/duan-yongping-mind]] · [[concepts/buffett-mind]] · [[concepts/lin-yuan-mind]] · [[concepts/abel-mind]] |
-| 系统 | [[concepts/cron-system]] · [[concepts/hermes-config]] · [[concepts/skill-management]] · [[concepts/memory-system]] |
-| 健康 | [[concepts/health-tracking]] |
-| 政策 | [[concepts/policy-system]] |
-
-### Entities（具体实体）
-
-| 领域 | 页面 |
-|------|------|
-| 股票 | [[entities/stock-portfolio]] · [[entities/zhao-shang-bank]] · [[entities/byd]] · [[entities/ning-de-shi-dai]] · [[entities/603589-口子窖]] · [[entities/688017-绿的谐波]] · [[entities/zhong-an-peace]] · [[entities/zhong-ji-xu-chuang]] |
-| 人物/健康 | [[entities/liuli-health]] · [[entities/xuxiong-health]] |
-| 系统 | [[entities/克劳系统配置]] · [[entities/obsidian-cli]] |
-
-### Comparisons（对比分析）
-
-- [[comparisons/memory-tools]] — Agent 记忆工具对比
-
-### Queries（Dataview 查询）
-
-- [[queries/investment-overview]] — 投资知识库总览
-- [[queries/mind-network]] — 思维人物关系图
-
----
-
-## Raw Sources（原始文档）
-
-| 类型 | 文件 |
-|------|------|
-| 旧会话纪要 | raw/articles/daily_summary-2026-04-{18,19,22,23,24,26}.md（6 篇） |
-| 旧 Schema | raw/articles/SOUL_WIKI_SCHEMA.md |
-| 回测数据 | raw/2026四档股票筛选与K线回测.md · raw/2026年美股港股A股筛选与K线回测.md |
-
----
-
-## 模板
-
-- [[templates/entity-template]] — 实体页模板
-- [[templates/concept-template]] — 概念页模板
-
-## Related
-
-- [[SCHEMA]] — Wiki Schema（结构与操作规范）
-- [[log]] — Wiki Log（操作日志）
-
-| [[concepts/会话纪要_2026-06-09-wiki改造.md]] | concept | 完成 Karpathy LLM Wiki 改造，重写 SCHEMA.md、index.md、log.md，新增 wiki_lint.py 和 wiki_auto_ingest.py。
-- 重写 SCHEMA.md 从 OpenClaw 导向改为四大领域（投资/政策/健康/系统）
-- 修复 index |
-| [[entities/会话纪要_2026-06-09-wiki全自动改造.md]] | entity | 完成 Karpathy LLM Wiki 从静态仓库到自动运维系统的完整改造。包括 SCHEMA/index/log 重写、断链修复、lint 脚本、自动 ingester、双 Cron 调度。
-- SCHEMA.md：从 OpenClaw 导向改为四大领域（投资/政策/健康/系统），118 行
-- |
-| [[comparisons/会话纪要_2026-06-09-MemoryCachingRNN论文.md]] | comparison | 谷歌/CMU 联合团队提出 "Memory Caching (MC)" 技术，让 RNN 的内存容量可以随序列长度动态增长，在保持 O(L) 计算复杂度的同时接近 Transformer 的检索性能。这是近年来最实用的 RNN 改进方案之一，可能改变长上下文 AI 的架构选择。
-- **标题**：M |
-| [[concepts/会话纪要_2026-06-09-Karpathyautoresearch.md]] | concept | Andrej Karpathy 在 GitHub 开源了 autoresearch 项目，5天获2.5万star。核心是让 AI 自主完成"想法→改代码→跑实验→分析结果"的科研循环。三文件架构极其极简：train.py（改）、prepare.py（只读）、program.md（指令）。每次实验限5 |
-| [[entities/会话纪要_2026-06-09-Karpathy项目全景.md]] | entity | Andrej Karpathy 是 AI 领域最重要的开源推动者之一。从 Tesla Autopilot 到 OpenAI，再到 Stanford 教学、Eureka Labs，他的项目覆盖了计算机视觉、LLM 训练、AI 教育、自主研究等全栈。本文按时间线整理他的核心项目，并评估与我们研究的关系。 |
-| [[concepts/会话纪要_2026-06-09-VisionBananaVsVJEPAXxx.md]] | concept | Google DeepMind 发布 Vision Banana，证明"图像生成器可以通用视觉学习者"——把 Nano Banana Pro 微调为能做分割/深度估计等多任务的通用视觉模型。同期杨立昆在 Vivatech 发布 V-JEPA 2，是首个在视频上训练的视频世界模型。两者都来自顶级 AI |
-| [[entities/会话纪要_2026-06-09-量化周度复盘Markdown排版.md]] | entity | - 📈 **本周强势**: 工商银行 **+2.72%**
-- 📉 **本周弱势**: 赛力斯 **-11.70%**，腾讯 **-5.90%**
-- 🔴 **赛力斯距止损仅3.9%**，已触发卖出信号
-1. 🔴 **赛力斯止损**：已触发卖出信号，需无条件执行
-2. ⚠️ **移动H止损位**：7 |
-| [[entities/会话纪要_2026-06-09-投资委员会成员持仓追踪.md]] | entity | 数据截止：2026-06-09 收盘价 | 股价来源：Yahoo Finance + 新浪财经
-持仓数据：2026 Q1 13F文件（最新公开数据）
-2025年底巴菲特卸任CEO，阿贝尔接任。这是阿贝尔时代首份完整季报（Q1 2026）。
-- **清仓16只**：亚马逊、Visa、万事达、联合健康、 |
-| [[entities/量化报告排版格式规范.md]] | entity | ```
-━━━━━━━━━━━━━━━━━━━━
-📈 量化简报 · YYYY-MM-DD 周几
-【大盘】
-🟢 上证指数: xxx.xx (+x.xx%)
-🟢 沪深300: xxx.xx (+x.xx%)
-🔴 恒生指数: xxx.xx (-x.xx%)
-🔴 纳斯达克: xxx.xx (-x.xx%)
- |
+| [[entities/测试_飞轮验证_20260707_飞轮测试.md]] | entity | title: 测试-J-space飞轮验证
+created: 2026-07-07
+tags: [AI理论, 认知科学]
+这是飞轮测试注入的内容。
+- J-space = 全局工作空间
+- 全局广播机制
+- 跨模块信息整合 |
+| [[concepts/辩论-J-space-真实飞轮测试.md]] | concept | **原文**：External commentary on *Verbalizable Representations Form a Global Workspace in Language Models*
+**来源**：Anthropic 官方 PDF（2026 年 6 月）
+**文件**：Gur |
+| [[entities/审计测试_20260707_163025_karpathy-audit-test.md]] | entity | **Session**: `karpathy-audit-test`
+**领域**: general
+**消息数**: 3
+查下会话 Wiki 和 memory 之间的联动
+我查一下当前会话与 Wiki、Memory 之间的联动机制。
+hooks 目录空的，wiki 也是空的（只有 concept  |
+| [[entities/J-space查询_真实会话_20260707.md]] | entity | **Session**: `jspace-query-test`
+**领域**: ai
+**消息数**: 3
+J-space 是啥，帮我看看
+让我先搜索一下 J-space 的最新资料，同时从记忆里回顾你之前提到的相关背景。
+根据搜索结果，给你梳理一下：
+**一句话定义**：这是认知科学和神经科学中 |
+| [[entities/健康日报_2026-07-08.md]] | entity | - 晨起空腹: 74.0 kg
+- 跳绳: 500 个（目标）
+- 摄入: 1300-1500 kcal（目标）
+- 发作: 无
+(无)
+来源: Health Cron (每日20:00自动记录)
+title: 健康日报 2026-07-08
+created: 2026-07-08
+updated: |
+| [[concepts/对话-J-space-克劳架构启发-2026-07-07.md]] | concept | **克劳最缺的三个能力**（按优先级）：
+1. **选择性瓶颈**：什么信息"进入意识"，什么信息"只是后台处理"
+2. **自我监控 (C2)**：知道自己在想什么、不知道什么
+3. **隐蔽思维记录**：不输出但模型内部持有的中间状态
+**三个核心障碍**：
+1. J-space 不是独立模块， |
+| [[concepts/辩论-J-space-全球工作空间-认知科学评审-2026-07-07.md]] | concept | **原文**：External commentary on *Verbalizable Representations Form a Global Workspace in Language Models*
+**来源**：Anthropic 官方 PDF（2026 年 6 月）
+**文件**：Gur |
+| [[concepts/会话纪要_20260708_101143_20260707_173618_9107db36.md]] | concept | **session_id**: `20260707_173618_9107db36`
+**领域**: policy
+**消息数**: 64
+[/learn] The user wants you to learn a reusable skill from the request below, an |
+| [[concepts/会话纪要_20260708_101155_20260705_094133_dc65d05a.md]] | concept | **session_id**: `20260705_094133_dc65d05a`
+**领域**: health
+**消息数**: 82
+我已经把斯坦福STORM方法论打包成skill并开源了，欢迎使用，有什么问题，大家也可以反馈给我，我继续优化。
+开源地址：https://github.com/ |
+| [[entities/会话纪要_20260708_101155_20260706_102629_7b36a729.md]] | entity | **session_id**: `20260706_102629_7b36a729`
+**领域**: policy
+**消息数**: 111
+搜集在青浦区 上海市 国家部委关于新建物流产业园区的补贴，入驻企业为无人机、无人车研发生产和制造
+继续
+我来系统搜集青浦区/上海市/国家部委三级关于无人机/无 |
+| [[concepts/会话纪要_20260708_101156_20260701_084019_73910c95.md]] | concept | **session_id**: `20260701_084019_73910c95`
+**领域**: system
+**消息数**: 387
+3 个具体淘宝型号推荐
+刘理没给具体需求——是买什么品类？不同品类推荐标准差太多。
+需要先确认方向：
+{"question": "想推荐哪个品类的淘宝型号？" |
+| [[concepts/会话纪要_20260708_101156_20260703_100338_0cb80400.md]] | concept | **session_id**: `20260703_100338_0cb80400`
+**领域**: policy
+**消息数**: 141
+https://mp.weixin.qq.com/s/UHvLAYJXNSnIVW_NAdsE6Q?scene=1&click_id=113386998 写的 |
+| [[entities/健康日报_2026-07-08.md]] | entity | - 晨起空腹: 74.0 kg
+- 跳绳: 500 个（目标）
+- 摄入: 1300-1500 kcal（目标）
+- 发作: 无
+(无)
+来源: Health Cron (每日20:00自动记录)
+title: 健康日报 2026-07-08
+created: 2026-07-08
+updated: |
